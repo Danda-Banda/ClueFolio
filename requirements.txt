@@ -1,0 +1,10 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+python-multipart==0.0.20
+python-pptx==1.0.2
+PyMuPDF==1.25.5
+Pillow==11.2.1
+requests==2.32.3
+pytesseract==0.3.13
+pytest==8.3.5
+urllib3>=2.2,<3
